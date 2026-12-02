@@ -1,6 +1,8 @@
+beautifulsoup4==4.15.0
 ipython
 jupyterlab
 loguru
+lxml==6.1.3
 matplotlib
 mkdocs
 notebook
@@ -9,6 +11,7 @@ pandas
 pip
 pytest
 python-dotenv
+requests==2.34.2
 ruff
 scikit-learn
 tqdm

@@ -1,6 +1,6 @@
 # Data (no se versiona el contenido real, solo la estructura de carpetas)
-/data/*
-!data/*/
+data/**
+!data/**/
 !data/**/.gitkeep
 
 # Mac OS-specific storage files
